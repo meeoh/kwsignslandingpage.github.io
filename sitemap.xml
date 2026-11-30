@@ -1,27 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://kwsigns.com/</loc>
-  <lastmod>2020-07-16T15:32:11+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://kwsigns.com/index.html</loc>
-  <lastmod>2020-07-16T15:32:11+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://kwsigns.com/catalog.pdf</loc>
-  <lastmod>2020-07-16T15:32:11+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://kwsigns.com/</loc></url>
+<url><loc>https://kwsigns.com/categories/</loc></url>
+<url><loc>https://kwsigns.com/categories/frames-posts/</loc></url>
+<url><loc>https://kwsigns.com/categories/wire-stakes/</loc></url>
+<url><loc>https://kwsigns.com/categories/a-frames/</loc></url>
+<url><loc>https://kwsigns.com/categories/banner-stands/</loc></url>
+<url><loc>https://kwsigns.com/categories/display-products/</loc></url>
+<url><loc>https://kwsigns.com/products/model-1-steel-frames/</loc></url>
+<url><loc>https://kwsigns.com/products/model-100-steel-frames/</loc></url>
+<url><loc>https://kwsigns.com/products/angle-iron-frames/</loc></url>
+<url><loc>https://kwsigns.com/products/jd-pin-posts/</loc></url>
+<url><loc>https://kwsigns.com/products/jd-scroll-posts/</loc></url>
+<url><loc>https://kwsigns.com/products/aluminum-posts/</loc></url>
+<url><loc>https://kwsigns.com/products/t-bar-post/</loc></url>
+<url><loc>https://kwsigns.com/products/wind-spinner/</loc></url>
+<url><loc>https://kwsigns.com/products/rp-100-real-estate-frame/</loc></url>
+<url><loc>https://kwsigns.com/products/kw1-wire-stake/</loc></url>
+<url><loc>https://kwsigns.com/products/kw2-wire-stake/</loc></url>
+<url><loc>https://kwsigns.com/products/kw3-wire-stake/</loc></url>
+<url><loc>https://kwsigns.com/products/kw4-wire-stake/</loc></url>
+<url><loc>https://kwsigns.com/products/kw5-wire-stake/</loc></url>
+<url><loc>https://kwsigns.com/products/u-stake-bag-sign-holder/</loc></url>
+<url><loc>https://kwsigns.com/products/model-108-a-frames/</loc></url>
+<url><loc>https://kwsigns.com/products/sidewalk-frame-black/</loc></url>
+<url><loc>https://kwsigns.com/products/sidewalk-frame-white/</loc></url>
+<url><loc>https://kwsigns.com/products/rb-100-economy-roll-up/</loc></url>
+<url><loc>https://kwsigns.com/products/rb-200-premium-roll-up/</loc></url>
+<url><loc>https://kwsigns.com/products/rb-300-x-banner/</loc></url>
+<url><loc>https://kwsigns.com/products/snap-frames/</loc></url>
+<url><loc>https://kwsigns.com/products/floor-stands/</loc></url>
+<url><loc>https://kwsigns.com/products/brochure-holder/</loc></url>
+<url><loc>https://kwsigns.com/products/hinge-handles/</loc></url>
+<url><loc>https://kwsigns.com/products/standoffs/</loc></url>
 </urlset>
