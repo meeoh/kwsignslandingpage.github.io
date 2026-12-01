@@ -1,0 +1,43 @@
+.family-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.family-photo {
+  margin: 0;
+  text-align: center;
+}
+
+.family-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+}
+
+.family-specs h3,
+.family-specs p {
+  margin: 0 0 8px;
+}
+
+.family-specs dt {
+  font-weight: bold;
+}
+
+.family-specs dd {
+  margin: 0 0 8px;
+}
+
+@media (max-width: 700px) {
+  .family-intro,
+  main .family-specs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .family-photo img {
+    max-height: 260px;
+  }
+}
