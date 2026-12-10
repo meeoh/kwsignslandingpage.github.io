@@ -6,9 +6,8 @@ function normalizeStockSku(s){return String(s||'').trim().toUpperCase();}
 function stockLabel(sku){
  if(!stockState.loaded)return 'Live stock unavailable';
  let v=stockState.rows[normalizeStockSku(sku)];
- if(v===undefined)return 'Contact sales';
- if(v===null)return 'Contact sales';
- return Number(v).toLocaleString('en-CA');
+ if(!Number.isFinite(v))return 'Please email for ETA';
+ return v.toLocaleString('en-CA');
 }
 function refreshStockText(){
  document.querySelectorAll('[data-stock-sku]').forEach(el=>{
